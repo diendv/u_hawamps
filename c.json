@@ -1,4 +1,25 @@
 {
   "v": 1,
-  "items": []
+  "items": [
+    {
+      "maWeb": 26120101,
+      "nenTang": "android",
+      "khoaVo": "1.0.9+11",
+      "url": "https://github.com/diendv/u_hawamps/releases/download/r26120101/p.bin",
+      "sha256": "89e02de368b669190cef37c441cb67cda79c1b5858a4e7501746d4294fae0966",
+      "sig": "SVcgagd7d+GwKqwAacLPx4RSWMG+37FRWI0nbz2WnqbbvqUFcXhOT+SpIVkwJbR/0cZhPBdixkBq4mbfeBltfAkNuKWAnFmnFaNIm2mgtZPtIxQOmuhUX9ODVGljqbn56kHO5jr3omqHUzDsu4h29PTIE+hYIjgUoHp5VSVWe5Anxco+X5HMBNFXqJq8UOuQ/Z0EFojkJ/dYwSZCDjonCtgnbGmk9acdwC9x14ENHiImf+WLcnRXgOvaJzriVHZUoK3kkCifzREwK2RG+PL/9Xdw6XSbKr7A1oX/cPPFeYcVxgsCUnLGhU6rbP25fA0kmL2zAq7PfYHujuCj3cf+UA==",
+      "batBuoc": false,
+      "ghiChu": "Update 1 số tiện ích mới"
+    },
+    {
+      "maWeb": 26120101,
+      "nenTang": "ios",
+      "khoaVo": "1.0.9+12",
+      "url": "https://github.com/diendv/u_hawamps/releases/download/r26120101/p.bin",
+      "sha256": "89e02de368b669190cef37c441cb67cda79c1b5858a4e7501746d4294fae0966",
+      "sig": "SVcgagd7d+GwKqwAacLPx4RSWMG+37FRWI0nbz2WnqbbvqUFcXhOT+SpIVkwJbR/0cZhPBdixkBq4mbfeBltfAkNuKWAnFmnFaNIm2mgtZPtIxQOmuhUX9ODVGljqbn56kHO5jr3omqHUzDsu4h29PTIE+hYIjgUoHp5VSVWe5Anxco+X5HMBNFXqJq8UOuQ/Z0EFojkJ/dYwSZCDjonCtgnbGmk9acdwC9x14ENHiImf+WLcnRXgOvaJzriVHZUoK3kkCifzREwK2RG+PL/9Xdw6XSbKr7A1oX/cPPFeYcVxgsCUnLGhU6rbP25fA0kmL2zAq7PfYHujuCj3cf+UA==",
+      "batBuoc": false,
+      "ghiChu": "Update 1 số tiện ích mới"
+    }
+  ]
 }
