@@ -2,6 +2,46 @@
   "v": 1,
   "items": [
     {
+      "maWeb": 26122401,
+      "nenTang": "android",
+      "khoaVo": "1.0.11+15",
+      "url": "https://github.com/diendv/u_hawamps/releases/download/r26122401/p.bin",
+      "sha256": "ac9f5e679f5f966f15e0f3f855a8efc182a372ee9c9b559b443ab792a4249ae5",
+      "sig": "VLfn23xLjPLrir2/W3LMGq3B51wEx6gv+IejNsz0sC13I2aFQRAZrO3fu7qeplpfiNT+4SHVYnKxOFGhdaFl172ixSEfn5QAjiA63XkRoC29Jy7VMfnT1cyZXzypX4INBLSEZhiPAev0k/z8Qio351QDa9AkW/1H+9jcbjweB7DPfvm1CkSc8gJcC0OS4U9YLJzpJtqXVFRK7HxMHBwWm8lmROzSmghMlV8tnYgLXV7yp5Vg156UAw/WpOG67ZJ+oTx7rCtvrKjPL/aHTHL9Rw29MmZvZxV+N3Orkjq+TmtQAdhuK2JfgGS1aKY2qx1QkS5G1CTwkeGsI0XAkcmU8g==",
+      "batBuoc": false,
+      "ghiChu": "Update 1 số tiện ích mới"
+    },
+    {
+      "maWeb": 26122401,
+      "nenTang": "android",
+      "khoaVo": "1.0.9+11",
+      "url": "https://github.com/diendv/u_hawamps/releases/download/r26122401/p.bin",
+      "sha256": "ac9f5e679f5f966f15e0f3f855a8efc182a372ee9c9b559b443ab792a4249ae5",
+      "sig": "VLfn23xLjPLrir2/W3LMGq3B51wEx6gv+IejNsz0sC13I2aFQRAZrO3fu7qeplpfiNT+4SHVYnKxOFGhdaFl172ixSEfn5QAjiA63XkRoC29Jy7VMfnT1cyZXzypX4INBLSEZhiPAev0k/z8Qio351QDa9AkW/1H+9jcbjweB7DPfvm1CkSc8gJcC0OS4U9YLJzpJtqXVFRK7HxMHBwWm8lmROzSmghMlV8tnYgLXV7yp5Vg156UAw/WpOG67ZJ+oTx7rCtvrKjPL/aHTHL9Rw29MmZvZxV+N3Orkjq+TmtQAdhuK2JfgGS1aKY2qx1QkS5G1CTwkeGsI0XAkcmU8g==",
+      "batBuoc": false,
+      "ghiChu": "Update 1 số tiện ích mới"
+    },
+    {
+      "maWeb": 26122401,
+      "nenTang": "ios",
+      "khoaVo": "1.0.11+16",
+      "url": "https://github.com/diendv/u_hawamps/releases/download/r26122401/p.bin",
+      "sha256": "ac9f5e679f5f966f15e0f3f855a8efc182a372ee9c9b559b443ab792a4249ae5",
+      "sig": "VLfn23xLjPLrir2/W3LMGq3B51wEx6gv+IejNsz0sC13I2aFQRAZrO3fu7qeplpfiNT+4SHVYnKxOFGhdaFl172ixSEfn5QAjiA63XkRoC29Jy7VMfnT1cyZXzypX4INBLSEZhiPAev0k/z8Qio351QDa9AkW/1H+9jcbjweB7DPfvm1CkSc8gJcC0OS4U9YLJzpJtqXVFRK7HxMHBwWm8lmROzSmghMlV8tnYgLXV7yp5Vg156UAw/WpOG67ZJ+oTx7rCtvrKjPL/aHTHL9Rw29MmZvZxV+N3Orkjq+TmtQAdhuK2JfgGS1aKY2qx1QkS5G1CTwkeGsI0XAkcmU8g==",
+      "batBuoc": false,
+      "ghiChu": "Update 1 số tiện ích mới"
+    },
+    {
+      "maWeb": 26122401,
+      "nenTang": "ios",
+      "khoaVo": "1.0.9+12",
+      "url": "https://github.com/diendv/u_hawamps/releases/download/r26122401/p.bin",
+      "sha256": "ac9f5e679f5f966f15e0f3f855a8efc182a372ee9c9b559b443ab792a4249ae5",
+      "sig": "VLfn23xLjPLrir2/W3LMGq3B51wEx6gv+IejNsz0sC13I2aFQRAZrO3fu7qeplpfiNT+4SHVYnKxOFGhdaFl172ixSEfn5QAjiA63XkRoC29Jy7VMfnT1cyZXzypX4INBLSEZhiPAev0k/z8Qio351QDa9AkW/1H+9jcbjweB7DPfvm1CkSc8gJcC0OS4U9YLJzpJtqXVFRK7HxMHBwWm8lmROzSmghMlV8tnYgLXV7yp5Vg156UAw/WpOG67ZJ+oTx7rCtvrKjPL/aHTHL9Rw29MmZvZxV+N3Orkjq+TmtQAdhuK2JfgGS1aKY2qx1QkS5G1CTwkeGsI0XAkcmU8g==",
+      "batBuoc": false,
+      "ghiChu": "Update 1 số tiện ích mới"
+    },
+    {
       "maWeb": 26122101,
       "nenTang": "android",
       "khoaVo": "1.0.11+15",
@@ -40,46 +80,6 @@
       "sig": "DL4SrRTe+MUFa99ApugIno7QFth+A/5LU8pFE/298x33Vw2BgcbqMBLC0Mz8yZR18PjSDfIl+XnL8MzMm9LahYzZBa2YEbaATMJKIIgTLYOnkm3afeyRsWG0qKK0rJ1eDX7Ql+xrpdvIzyCn7F3n08aBLrWhH1iQObDXnHa90Z9BbgxjpfqgkZ91K+yR6+JOyR64XCXJIlJsGtoeHCa2X4GbDi5uvxKsvBKMG3ggBoXzD5XfX12Isni3s/M7c6vVflSb5gZsCQlfu55OYQZrzVYKOAAh7mDfpAodsqCndV26FXGLiv9+IromFtIE9x5cIqyqxH0z9RD6cbOLdWcDNw==",
       "batBuoc": false,
       "ghiChu": "Fix 1 số lỗi quy trình xét duyệt"
-    },
-    {
-      "maWeb": 26120801,
-      "nenTang": "android",
-      "khoaVo": "1.0.11+15",
-      "url": "https://github.com/diendv/u_hawamps/releases/download/r26120801/p.bin",
-      "sha256": "020eecf8b315535ca6b6986095c6b162da0747f9c9666aba8370438c59ce01a2",
-      "sig": "NDiu3gJubnKJCaWA0Ce3aEYupUtl4/ZIMIArq+Xjm/CKCcUchI60mP2APxA9xWmGmuOFTQA9Fb/V4sU1R5VNIFN/KEFCEyE/SWhfJkfeQvPzpX+cMDheWsaMHHKJG7lB9F1rZvvvnRZ9pwNCDAmA1eYdxCJWFKvBrb6Kk2XvVD3Z2123yVh4lFg7LW+DPRjOCXuUGopA0eBgaIBhtm7axznsnhLubbA0vBcpom9VZiqmXUmEAT543svI2hUJV/9gPwFbV2wJFQdQgMorAoWp6gFLJ5S62UQisobr9aA/8W0eXRyDIWNGjpnBFJF7cOVKXQKUDKM/ygiTMIXUFLBFrA==",
-      "batBuoc": false,
-      "ghiChu": "Update 1 số tiện ích mới"
-    },
-    {
-      "maWeb": 26120801,
-      "nenTang": "android",
-      "khoaVo": "1.0.9+11",
-      "url": "https://github.com/diendv/u_hawamps/releases/download/r26120801/p.bin",
-      "sha256": "020eecf8b315535ca6b6986095c6b162da0747f9c9666aba8370438c59ce01a2",
-      "sig": "NDiu3gJubnKJCaWA0Ce3aEYupUtl4/ZIMIArq+Xjm/CKCcUchI60mP2APxA9xWmGmuOFTQA9Fb/V4sU1R5VNIFN/KEFCEyE/SWhfJkfeQvPzpX+cMDheWsaMHHKJG7lB9F1rZvvvnRZ9pwNCDAmA1eYdxCJWFKvBrb6Kk2XvVD3Z2123yVh4lFg7LW+DPRjOCXuUGopA0eBgaIBhtm7axznsnhLubbA0vBcpom9VZiqmXUmEAT543svI2hUJV/9gPwFbV2wJFQdQgMorAoWp6gFLJ5S62UQisobr9aA/8W0eXRyDIWNGjpnBFJF7cOVKXQKUDKM/ygiTMIXUFLBFrA==",
-      "batBuoc": false,
-      "ghiChu": "Update 1 số tiện ích mới"
-    },
-    {
-      "maWeb": 26120801,
-      "nenTang": "ios",
-      "khoaVo": "1.0.11+16",
-      "url": "https://github.com/diendv/u_hawamps/releases/download/r26120801/p.bin",
-      "sha256": "020eecf8b315535ca6b6986095c6b162da0747f9c9666aba8370438c59ce01a2",
-      "sig": "NDiu3gJubnKJCaWA0Ce3aEYupUtl4/ZIMIArq+Xjm/CKCcUchI60mP2APxA9xWmGmuOFTQA9Fb/V4sU1R5VNIFN/KEFCEyE/SWhfJkfeQvPzpX+cMDheWsaMHHKJG7lB9F1rZvvvnRZ9pwNCDAmA1eYdxCJWFKvBrb6Kk2XvVD3Z2123yVh4lFg7LW+DPRjOCXuUGopA0eBgaIBhtm7axznsnhLubbA0vBcpom9VZiqmXUmEAT543svI2hUJV/9gPwFbV2wJFQdQgMorAoWp6gFLJ5S62UQisobr9aA/8W0eXRyDIWNGjpnBFJF7cOVKXQKUDKM/ygiTMIXUFLBFrA==",
-      "batBuoc": false,
-      "ghiChu": "Update 1 số tiện ích mới"
-    },
-    {
-      "maWeb": 26120801,
-      "nenTang": "ios",
-      "khoaVo": "1.0.9+12",
-      "url": "https://github.com/diendv/u_hawamps/releases/download/r26120801/p.bin",
-      "sha256": "020eecf8b315535ca6b6986095c6b162da0747f9c9666aba8370438c59ce01a2",
-      "sig": "NDiu3gJubnKJCaWA0Ce3aEYupUtl4/ZIMIArq+Xjm/CKCcUchI60mP2APxA9xWmGmuOFTQA9Fb/V4sU1R5VNIFN/KEFCEyE/SWhfJkfeQvPzpX+cMDheWsaMHHKJG7lB9F1rZvvvnRZ9pwNCDAmA1eYdxCJWFKvBrb6Kk2XvVD3Z2123yVh4lFg7LW+DPRjOCXuUGopA0eBgaIBhtm7axznsnhLubbA0vBcpom9VZiqmXUmEAT543svI2hUJV/9gPwFbV2wJFQdQgMorAoWp6gFLJ5S62UQisobr9aA/8W0eXRyDIWNGjpnBFJF7cOVKXQKUDKM/ygiTMIXUFLBFrA==",
-      "batBuoc": false,
-      "ghiChu": "Update 1 số tiện ích mới"
     }
   ]
 }
